@@ -15,11 +15,11 @@ const form = reactive({
   includeLowercase: true,
   includeNumbers: true,
   includeSymbols: true,
-  // 各字符类型在生成时的权重（相对值）
+  // 各字符类型在生成时的权重（相对值），特殊字符默认占比低一些
   weights: {
-    uppercase: 1,
-    lowercase: 1,
-    numbers: 1,
+    uppercase: 2,
+    lowercase: 3,
+    numbers: 2,
     symbols: 1,
   } as Record<TypeKey, number>,
 });
@@ -37,12 +37,7 @@ const TYPE_OPTIONS: {
 
 // 数字输入框的本地值：仅在失焦后写回 form 并重新生成密码
 const lengthInput = ref<number | null>(form.passwordLength);
-const weightInputs = reactive<Record<TypeKey, number | null>>({
-  uppercase: 1,
-  lowercase: 1,
-  numbers: 1,
-  symbols: 1,
-});
+const weightInputs = reactive<Record<TypeKey, number | null>>({...form.weights});
 
 const commitLength = () => {
   const value = Math.floor(Number(lengthInput.value));
@@ -62,8 +57,8 @@ const commitWeight = (key: TypeKey) => {
   form.weights[key] = value;
 };
 
-// 用户选择的特殊字符集(初始包含所有预设字符)
-const selectedSymbols = ref<string[]>(PRESET_SYMBOLS.split(''));
+// 用户选择的特殊字符集(默认只选中感叹号和艾特)
+const selectedSymbols = ref<string[]>(['!', '@']);
 
 const password = ref('');
 
