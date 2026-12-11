@@ -19,6 +19,10 @@ import {
   ThunderboltOutlined,
   DownloadOutlined,
   FieldTimeOutlined,
+  PartitionOutlined,
+  GlobalOutlined,
+  DeploymentUnitOutlined,
+  VideoCameraOutlined,
 } from '@ant-design/icons-vue'
 
 /**
@@ -72,6 +76,10 @@ const iconMap: Record<string, FunctionalComponent<AntdIconProps>> = {
   ThunderboltOutlined,
   DownloadOutlined,
   FieldTimeOutlined,
+  PartitionOutlined,
+  GlobalOutlined,
+  DeploymentUnitOutlined,
+  VideoCameraOutlined,
 }
 
 /**

@@ -218,6 +218,52 @@
           ]
         },
         {
+          "path": "low-voltage-tool",
+          "meta": { "title": "弱电工具" },
+          "children": [
+            {
+              "path": "ethernet-pinout",
+              "component": "@/views/Tools/LowVoltageTool/EthernetPinoutTool.vue",
+              "meta": {
+                "icon": "PartitionOutlined",
+                "title": "网线线序查询",
+                "description": "查看 T568A 与 T568B 两种网线线序标准的针脚定义和颜色对照，了解直通线与交叉线的制作区别。适用于水晶头制作、弱电布线和网络故障排查。",
+                "seoDescription": "网线线序查询工具，对照T568A与T568B两种标准的针脚颜色定义，高亮差异针脚，说明直通线与交叉线区别，适用于水晶头制作与弱电布线"
+              }
+            },
+            {
+              "path": "ip-subnet-calculator",
+              "component": "@/views/Tools/LowVoltageTool/IpSubnetCalculator.vue",
+              "meta": {
+                "icon": "GlobalOutlined",
+                "title": "IP 子网计算器",
+                "description": "输入 IPv4 地址并选择子网前缀，自动计算子网掩码、网络地址、广播地址、可用主机范围和主机数量。结果支持点击复制，适用于网络规划与弱电调试。",
+                "seoDescription": "IP子网计算器，输入IPv4地址和CIDR前缀即可计算子网掩码、网络地址、广播地址与可用主机范围，支持/0到/32全部前缀，结果一键复制"
+              }
+            },
+            {
+              "path": "rack-unit-calculator",
+              "component": "@/views/Tools/LowVoltageTool/RackUnitCalculator.vue",
+              "meta": {
+                "icon": "DeploymentUnitOutlined",
+                "title": "机柜 U 数计算",
+                "description": "录入机柜内的设备名称、占用 U 数和数量，自动统计总 U 数并匹配常见机柜规格，给出剩余空间和使用率建议。适用于弱电机房机柜选型与设备规划。",
+                "seoDescription": "机柜U数计算器，输入设备占用U数和数量自动统计总空间，从6U到47U常见规格中匹配建议机柜，显示剩余空间与使用率，适用于弱电机房规划"
+              }
+            },
+            {
+              "path": "surveillance-storage-calculator",
+              "component": "@/views/Tools/LowVoltageTool/SurveillanceStorageCalculator.vue",
+              "meta": {
+                "icon": "VideoCameraOutlined",
+                "title": "监控存储容量计算",
+                "description": "输入摄像头数量、单路码率、录像天数和每天录像时长，自动估算单路每天容量、总容量以及所需硬盘数量。支持自定义单块硬盘容量，适用于监控系统存储规划。",
+                "seoDescription": "监控存储容量计算器，根据摄像头数量、码率、录像天数和时长估算总容量与所需硬盘数量，支持自定义硬盘容量，快速完成安防监控存储规划"
+              }
+            }
+          ]
+        },
+        {
           "path": "mock-tool",
           "meta": { "title": "Mock工具" },
           "children": [
